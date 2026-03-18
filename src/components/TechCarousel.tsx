@@ -74,7 +74,7 @@ export default function TechCarousel() {
     <div className="bg-mist border-y border-edge py-10 overflow-hidden">
 
       {/* Label + swipe hint */}
-      <div className="flex items-center justify-center gap-3 mb-5 px-6">
+      <div className="flex items-center gap-3 mb-5 px-6 max-w-5xl mx-auto">
         <span className="text-[0.68rem] tracking-[0.14em] uppercase text-accent font-medium">
           Tools I've Used
         </span>
@@ -92,41 +92,43 @@ export default function TechCarousel() {
       </div>
 
       {/* Scrollable track */}
-      <div
-        ref={trackRef}
-        className="
-          flex gap-0 overflow-x-auto scrollbar-hide
-          cursor-grab select-none
-          px-6
-        "
-        onMouseDown={onMouseDown}
-        onMouseUp={onMouseUp}
-        onMouseLeave={onMouseUp}
-        onMouseMove={onMouseMove}
-      >
-        {LOOPED_TECH.map(({ name, logo }, i) => (
-          <div
-            key={`${name}-${i}`}
-            className="
-              flex flex-col items-center gap-2
-              px-7 py-2 flex-shrink-0
-              transition-transform duration-200 hover:-translate-y-1
-            "
-          >
-            <img
-              src={logo}
-              alt={name}
-              draggable={false}
-              className="w-9 h-9 object-contain transition-all duration-200"
-            />
-            <span className="text-[0.68rem] tracking-[0.06em] uppercase text-stone whitespace-nowrap">
-              {name}
-            </span>
-          </div>
-        ))}
+      <div className="relative">
+        <div
+          ref={trackRef}
+          className="
+            flex gap-0 overflow-x-auto scrollbar-hide
+            cursor-grab select-none
+            px-6
+          "
+          onMouseDown={onMouseDown}
+          onMouseUp={onMouseUp}
+          onMouseLeave={onMouseUp}
+          onMouseMove={onMouseMove}
+        >
+          {LOOPED_TECH.map(({ name, logo }, i) => (
+            <div
+              key={`${name}-${i}`}
+              className="
+                flex flex-col items-center gap-2
+                px-7 py-2 flex-shrink-0
+                transition-transform duration-200 hover:-translate-y-1
+              "
+            >
+              <img
+                src={logo}
+                alt={name}
+                draggable={false}
+                className="w-9 h-9 object-contain transition-all duration-200"
+              />
+              <span className="text-[0.68rem] tracking-[0.06em] uppercase text-stone whitespace-nowrap">
+                {name}
+              </span>
+            </div>
+          ))}
+        </div>
 
-        {/* Fade edge hint (right) */}
-        <div className="sticky right-0 flex-shrink-0 w-16 bg-gradient-to-l from-mist to-transparent pointer-events-none" />
+        {/* Fade edge hint (right) — sits on top of the scroll track */}
+        <div className="absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-mist to-transparent pointer-events-none" />
       </div>
     </div>
   )
