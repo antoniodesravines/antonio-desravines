@@ -60,7 +60,7 @@ export default function About() {
           <div className="absolute top-4 left-4 right-[-16px] bottom-[-16px] border border-accent/40" />
 
           <img
-              src="/img/Antonio DesRavines Headshot.JPG"
+              src="/img/antonio-headshot.jpg"
               alt="Antonio DesRavines"
               className="relative z-10 w-full aspect-[3/4] object-cover object-top"
             />

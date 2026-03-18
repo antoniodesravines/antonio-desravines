@@ -93,6 +93,8 @@ export default function TechCarousel() {
 
       {/* Scrollable track */}
       <div className="relative">
+        {/* Left fade */}
+        <div className="absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-mist to-transparent pointer-events-none z-10" />
         <div
           ref={trackRef}
           className="

@@ -16,7 +16,7 @@ const JOBS: Job[] = [
     role:     'Software Engineering Intern',
     period:   'May 2025 – August 2025',
     location: 'RTP, Raleigh NC',
-    logo: '/img/Cisco logo.png',
+    logo: '/img/cisco-logo.png',
     bullets: [
       // ── ADD YOUR BULLET POINTS HERE ──
       "Developed a Python-based automation script to distribute CVE bugs for 350+ various packages identified by Ciscos internal Corona scanner.",
@@ -104,7 +104,7 @@ export default function Experience() {
 
                 {/* Content */}
                 <div>
-                  <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 mb-1">
+                  <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-y-0.5 sm:gap-x-4 mb-1">
                     <h3 className="font-serif text-[1.25rem] sm:text-[1.4rem] font-bold tracking-tight text-white">
                       {job.company}
                     </h3>
