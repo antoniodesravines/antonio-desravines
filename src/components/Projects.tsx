@@ -33,11 +33,11 @@ const PROJECTS: Project[] = [
     github:  'https://github.com/antoniodesravines/shell-project',
   },
   {
-    name:        'Hackathon',
-    description: 'Placeholder for whatever we make during the hackathon this upcoming weekend',
-    // media: '/projects/allocator.png',
-    stack:   ['TBD'],
-    github:  'https://github.com/yourusername/memory-allocator',
+    name:        'FLARE',
+    description: 'An AI-powered operations dashboard built to detect equipment failures before they happen, automate engineer dispatch, and generate incident reports in real time. Placed first at North Carolina A&T State University’s 2026 Hackathon.',
+    media: '/vid/Chevron-demo.gif',
+    stack:   ['React', 'JavaScript', 'HTML', 'CSS', 'SQL'],
+    github:  'https://github.com/ifwoctopi/Chevron-Hackathon',
   },
   // ── PASTE A NEW PROJECT BLOCK HERE WHEN YOU'RE READY ──
   // {
